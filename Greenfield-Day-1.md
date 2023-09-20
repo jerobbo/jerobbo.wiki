@@ -36,4 +36,4 @@ User training
 
 Establish a mini SOC
 
-Probably been here about a year by now ;)
+Probably about a years work done now ;)
