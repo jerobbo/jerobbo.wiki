@@ -1,61 +1,41 @@
-This is NOT from a real place and is NOT complete. It's just a starter for 10...
+## Security Mission Statement
 
-You're going to want use the word MUST a lot :)
+At our organization, we care passionately about security. Security is at the core of everything we do. Our commitment to security ensures that our customers and colleagues can trust us, as we embed secure software practices throughout our entire lifecycle.
 
-Some kind of Mission Statement - 
+[Link to Security Incident Management Policy](#)
 
-We care passionately about security. Security is at the core of everything we do – our customers and colleagues can be safe with us because we build secure software practices throughout our lifecycle. 
+**Purpose**: The purpose of this policy is to establish management responsibilities and define a clear incident management action plan involving a series of actions that need to be taken in a consistent manner in the event an incident occurs.
 
-Link to your Security Incident Management Policy 
+## Colleague Responsibilities
+- **MUST**: Every colleague **MUST** comply with the group security policy and standards.
 
-The purpose of the policy is to establish management responsibilities and define a clear incident management action plan involving a series of actions that need to be taken in a consistent manner in the event an incident occurs
- 
+## Business Continuity
+- **MUST**: Systems **MUST** be recoverable in the event of a disaster.
 
- 
-Colleague Responsibilities
-Every colleague MUST comply with the group security policy and standards
- 
-Business Continuity
-Systems MUST be recoverable in the event of a disaster
- 
-Data Protection
-We MUST ensure that Customer, Colleague, Partner and Tesco data is protected
- 
-Identity and Access
-We MUST properly identify and control access to systems and data
+## Data Protection
+- **MUST**: We **MUST** ensure that Customer, Colleague, Partner, and Tesco data is protected.
 
-Secure APIs
-All APIs MUST be protected and secured
- 
-Secure Infrastructure
-We MUST secure our infrastructure
- 
-Secure Development
-We MUST carry out all systems development in a secure way
- 
-Then you might have some links to help people or an FAQ
+## Identity and Access
+- **MUST**: We **MUST** properly identify and control access to systems and data.
 
-Identify and Rotate Plaintext Credentials
+## Secure APIs
+- **MUST**: All APIs **MUST** be protected and secured.
 
- 
-Help With  Route to Live
- 
-Requesting Access to Technology Apps
+## Secure Infrastructure
+- **MUST**: We **MUST** secure our infrastructure.
 
- 
-Generate Personal Access Token in GitHub
+## Secure Development
+- **MUST**: We **MUST** carry out all systems development in a secure way.
 
- 
-A Guide for Securely Storing System Secrets
+## Helpful Links and FAQs
 
- 
-A Guide for System Secret Resetting and Sharing
- 
-Automate Creation of Passwords
- 
-Sharing system secrets (passwords, keys, tokens) securely with other teams
-
-Secrets Management Standard
-
-Third Party Security Policy 
-
+- [Identify and Rotate Plaintext Credentials](#)
+- [Help With Route to Live](#)
+- [Requesting Access to Technology Apps](#)
+- [Generate Personal Access Token in GitHub](#)
+- [A Guide for Securely Storing System Secrets](#)
+- [A Guide for System Secret Resetting and Sharing](#)
+- [Automate Creation of Passwords](#)
+- [Sharing system secrets (passwords, keys, tokens) securely with other teams](#)
+- [Secrets Management Standard](#)
+- [Third Party Security Policy](#)
