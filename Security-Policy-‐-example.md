@@ -14,25 +14,25 @@ At our organisation, we care passionately about security. Security is at the cor
 **Purpose**: The purpose of this policy is to establish management responsibilities and define a clear incident management action plan involving a series of actions that need to be taken in a consistent manner in the event an incident occurs.
 
 ## Colleague Responsibilities
-- **MUST**: Every colleague **MUST** comply with the group security policy and standards.
+- Every colleague **MUST** comply with the group security policy and standards.
 
 ## Business Continuity
-- **MUST**: Systems **MUST** be recoverable in the event of a disaster.
+- Systems **MUST** be recoverable in the event of a disaster.
 
 ## Data Protection
-- **MUST**: We **MUST** ensure that Customer, Colleague, Partner, and Tesco data is protected.
+- We **MUST** ensure that Customer, Colleague, Partner, and Tesco data is protected.
 
 ## Identity and Access
-- **MUST**: We **MUST** properly identify and control access to systems and data.
+- We **MUST** properly identify and control access to systems and data.
 
 ## Secure APIs
-- **MUST**: All APIs **MUST** be protected and secured.
+- All APIs **MUST** be protected and secured.
 
 ## Secure Infrastructure
-- **MUST**: We **MUST** secure our infrastructure.
+- We **MUST** secure our infrastructure.
 
 ## Secure Development
-- **MUST**: We **MUST** carry out all systems development in a secure way.
+- We **MUST** carry out all systems development in a secure way.
 
 ## Helpful Links and FAQs
 
