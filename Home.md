@@ -3,7 +3,7 @@ This is a Security Wiki that I share with colleagues and members of the Cybersec
 This is a work in progress at all times - please excuse any typos, formatting errors etc.
 
 
-## Some helpful links to information and tools I've written or collated are below:
+## Some helpful links to information and tools I've written or collated are in the right hand menu bar:
 
 
 Tooling
