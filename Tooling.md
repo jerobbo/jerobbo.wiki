@@ -49,9 +49,7 @@ API   Security | Apiiro
 
 <p style='margin:0in;font-family:Calibri;font-size:11.0pt'>&nbsp;</p>
 
-<p><cite style='margin:0in;font-family:Calibri;font-size:9.0pt;color:#595959'>From
-&lt;<a href="https://chat.openai.com/c/00b268be-1e03-4025-8db9-0be3f840c82e">https://chat.openai.com/c/00b268be-1e03-4025-8db9-0be3f840c82e</a>&gt;
-</cite></p>
+
 
 </div>
 
