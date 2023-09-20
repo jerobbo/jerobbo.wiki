@@ -2,6 +2,8 @@ This is just an example it is NOT real and is NOT complete - just a starter for 
 
 Get used to liking the word MUST ;)
 
+Also the links are dead, just for examples.
+
 
 ## Security Mission Statement
 
