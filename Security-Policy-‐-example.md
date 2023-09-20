@@ -1,0 +1,58 @@
+This is NOT from a real place and is NOT complete. It's just a starter for 10...
+
+Some kind of Mission Statement - 
+
+We care passionately about security. Security is at the core of everything we do – our customers and colleagues can be safe with us because we build secure software practices throughout our lifecycle. 
+
+Link to your Security Incident Management Policy 
+The purpose of the policy is to establish management responsibilities and define a clear incident management action plan involving a series of actions that need to be taken in a consistent manner in the event an incident occurs
+ 
+
+ 
+Colleague Responsibilities
+Every colleague MUST comply with the group security policy and standards
+ 
+Business Continuity
+Systems MUST be recoverable in the event of a disaster
+ 
+Data Protection
+We MUST ensure that Customer, Colleague, Partner and Tesco data is protected
+ 
+Identity and Access
+We MUST properly identify and control access to systems and data
+
+Secure APIs
+All APIs MUST be protected and secured
+ 
+Secure Infrastructure
+We MUST secure our infrastructure
+ 
+Secure Development
+We MUST carry out all systems development in a secure way
+ 
+Then you might have some links to help people or an FAQ
+
+Identify and Rotate Plaintext Credentials
+
+ 
+Help With  Route to Live
+ 
+Requesting Access to Technology Apps
+
+ 
+Generate Personal Access Token in GitHub
+
+ 
+A Guide for Securely Storing System Secrets
+
+ 
+A Guide for System Secret Resetting and Sharing
+ 
+Automate Creation of Passwords
+ 
+Sharing system secrets (passwords, keys, tokens) securely with other teams
+
+Secrets Management Standard
+
+Third Party Security Policy 
+
