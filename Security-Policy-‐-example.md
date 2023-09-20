@@ -1,6 +1,9 @@
+This is just an example it is NOT real and is NOT complete - just a starter for 10...
+
+
 ## Security Mission Statement
 
-At our organization, we care passionately about security. Security is at the core of everything we do. Our commitment to security ensures that our customers and colleagues can trust us, as we embed secure software practices throughout our entire lifecycle.
+At our organisation, we care passionately about security. Security is at the core of everything we do. Our commitment to security ensures that our customers and colleagues can trust us, as we embed secure software practices throughout our entire lifecycle.
 
 [Link to Security Incident Management Policy](#)
 
