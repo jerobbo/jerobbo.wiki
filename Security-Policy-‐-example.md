@@ -1,10 +1,13 @@
 This is NOT from a real place and is NOT complete. It's just a starter for 10...
 
+You're going to want use the word MUST a lot :)
+
 Some kind of Mission Statement - 
 
 We care passionately about security. Security is at the core of everything we do – our customers and colleagues can be safe with us because we build secure software practices throughout our lifecycle. 
 
 Link to your Security Incident Management Policy 
+
 The purpose of the policy is to establish management responsibilities and define a clear incident management action plan involving a series of actions that need to be taken in a consistent manner in the event an incident occurs
  
 
