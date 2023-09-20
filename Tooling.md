@@ -25,7 +25,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 Category | Tool
 -- | --
-SIEM   (Security Information and Event Management) | Splunk,   IBM QRadar, LogRhythm
+SIEM   (Security Information and Event Management) | Splunk,  Sentinel, IBM QRadar, LogRhythm
 Endpoint   Security and EDR (Endpoint Detection and Response) | Microsoft   Defender, CrowdStrike Falcon, Carbon Black
 Firewalls   and Network Security | Palo   Alto Networks, Cisco ASA, Fortinet FortiGate
 Web   and Email Security | Proofpoint,   Barracuda, Mimecast
