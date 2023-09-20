@@ -24,7 +24,7 @@ Processes, policies and ops - DFIR, insurance, DR etc..
 
 Getting more advanced now
 
-SIEM work, cross correlation and tying events across different security appliances to build a more holistic picture of the environment
+SIEM work, cross correlation and build a more holistic picture of the environment and potential threats
 
 SOAR
 
