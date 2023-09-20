@@ -30,7 +30,7 @@ Endpoint   Security and EDR (Endpoint Detection and Response) | Microsoft   Defe
 Firewalls   and Network Security | Palo   Alto Networks, Cisco ASA, Fortinet FortiGate
 Web   and Email Security | Proofpoint,   Barracuda, Mimecast
 Access   Control and Identity Management | Microsoft   Azure AD, Okta, Ping Identity
-Vulnerability   Assessment and Management (inc scanning) | Nessus,   Qualys, Rapid7 Nexpose, OpenVAS, Shodanm nmap
+Vulnerability   Assessment and Management (inc scanning) | Nessus,   Qualys, Rapid7 Nexpose, OpenVAS, Shodan, nmap
 Encryption   and Data Protection | Microsoft   BitLocker, VeraCrypt
 Intrusion   Detection and Prevention Systems (IDS/IPS) | Snort,   Suricata
 Security   Orchestration and Automation (SOAR) | Palo   Alto Cortex XSOAR, Splunk Phantom
