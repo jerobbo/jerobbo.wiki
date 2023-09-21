@@ -1,4 +1,6 @@
-Just a fun little exercise, thinking about going into an org who has basically ZERO security in place - what would you do? what order would you do things in? how much would it cost?
+Just a fun little exercise from a reddit post, thinking about going into an org who has basically ZERO security in place - what would you do? what order would you do things in? how much would it cost?
+
+My rough answer?
 
 Get the basics down and then get proactive
 
